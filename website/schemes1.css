@@ -1,0 +1,155 @@
+ body {
+     font-family: 'Poppins', sans-serif;
+ }
+
+ .top-bar {
+     background-color: #004d66;
+     color: white;
+     font-size: 25px;
+     padding: 7px 20px;
+ }
+
+ .topbar {
+     background-color: #003b5c;
+     color: white;
+     font-size: 25px;
+ }
+
+ .navbar-custom {
+     background-color: #2196f3;
+     font-size: 25px;
+ }
+
+
+ .navbar {
+     background-color: #2196f3;
+
+ }
+
+ .navbar-brand,
+ .nav-link,
+ .dropdown-toggle {
+     color: #fff !important;
+ }
+
+ .search-bar {
+     background-color: white;
+     border-radius: 8px;
+     padding: 1rem;
+     box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+     margin-top: 1rem;
+ }
+
+ .card-title {
+     font-size: 1rem;
+     color: #007bff;
+ }
+
+ .badge {
+     font-size: 0.7rem;
+ }
+
+ .card-text {
+     font-size: 0.9rem;
+ }
+
+ .view-details {
+     color: #00bcd4;
+     font-weight: 500;
+     text-decoration: none;
+ }
+
+ .view-details:hover {
+     text-decoration: underline;
+ }
+
+ .page-link {
+     color: #070809;
+ }
+
+ .page-link:hover {
+     background-color: #e9ecef;
+     color: #121212;
+ }
+
+ footer {
+     background-color: #1f2937;
+     color: #0e0e0f;
+     font-family: 'Poppins', sans-serif;
+ }
+
+ footer a {
+     color: #cbd5e1;
+     text-decoration: none;
+     font-size: 25px;
+ }
+
+ footer a:hover {
+     text-decoration: underline;
+ }
+
+ .social-icons a {
+     font-size: 20px;
+     margin-right: 10px;
+ }
+
+ .footer-divider {
+     border-top: 1px solid #374151;
+ }
+
+ body {
+     background-color: #f8f9fa;
+ }
+
+ .form-container {
+     background-color: white;
+     padding: 40px;
+     border-radius: 10px;
+     box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+ }
+
+ .signup-title {
+     font-weight: bold;
+     font-size: 2rem;
+ }
+
+ .header-bar {
+     background-color: #003b5c;
+     color: white;
+     font-size: 14px;
+ }
+
+ .navbar-custom {
+     background-color: #2196f3;
+ }
+
+ .form-control {
+     border-radius: 8px;
+ }
+
+ .btn-primary {
+     border-radius: 30px;
+ }
+
+ .divider {
+     display: flex;
+     align-items: center;
+     text-align: center;
+     margin: 20px 0;
+ }
+
+ .divider::before,
+ .divider::after {
+     content: '';
+     flex: 1;
+     height: 1px;
+     background: #ccc;
+ }
+
+ .divider::before {
+     margin-right: .5em;
+ }
+
+ .divider::after {
+     margin-left: .5em;
+ }

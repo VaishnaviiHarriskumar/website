@@ -1,0 +1,77 @@
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+.top-bar {
+    background-color: #004d66;
+    color: white;
+    font-size: 25px;
+    padding: 7px 20px;
+}
+
+.top-bar a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+.navbar {
+    background-color: #2196F3;
+    font-size: 25px;
+}
+
+.navbar a {
+    color: white !important;
+    margin-right: 20px;
+}
+
+.contact-box {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.form-control:focus {
+    box-shadow: none;
+    border-color: #0d6efd;
+}
+
+.contact-info i {
+    font-size: 1.2rem;
+    margin-right: 8px;
+}
+
+.contact-info b {
+    display: block;
+    margin-bottom: 4px;
+}
+
+.form-check {
+    margin-right: 1rem;
+}
+
+footer {
+    background-color: #1f2937;
+    color: #0e0e0f;
+    font-family: 'Poppins', sans-serif;
+}
+
+footer a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 25px;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+.social-icons a {
+    font-size: 20px;
+    margin-right: 10px;
+}
+
+.footer-divider {
+    border-top: 1px solid #374151;
+}

@@ -1,0 +1,61 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8f9fa;
+}
+
+.top-bar {
+    background-color: #02577a;
+    color: #fff;
+    font-size: 25px;
+    padding: 6px 0;
+}
+
+.navbar {
+    background-color: #2491f1;
+}
+
+.signup-section {
+    background-color: #fff;
+    padding: 60px 20px;
+}
+
+.signup-form input[type="text"],
+.signup-form input[type="email"],
+.signup-form input[type="password"] {
+    border-radius: 10px;
+}
+
+.signup-form .btn-primary {
+    border-radius: 25px;
+    font-weight: 600;
+}
+
+.divider {
+    text-align: center;
+    position: relative;
+    margin: 20px 0;
+}
+
+.divider::before,
+.divider::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    width: 40%;
+    height: 1px;
+    background: #ccc;
+}
+
+.divider::before {
+    left: 0;
+}
+
+.divider::after {
+    right: 0;
+}
+
+.divider span {
+    padding: 0 10px;
+    background: #fff;
+    position: relative;
+}
